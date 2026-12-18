@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:01:40.441268+00:00",
-  "calendarDatesChecked": 39,
+  "generatedAt": "2026-12-18T17:49:49.457900+00:00",
+  "calendarDatesChecked": 38,
   "records": [
     {
       "symbol": "ITW",
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.4233,
+      "trailingYieldPct": 2.3672,
       "annualizedDividend": null,
-      "historyPrice": 270.29,
+      "historyPrice": 276.7,
       "historyError": null,
       "forwardError": null
     },
@@ -190,9 +190,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.9388,
+      "trailingYieldPct": 4.8674,
       "annualizedDividend": null,
-      "historyPrice": 41.265,
+      "historyPrice": 41.87,
       "historyError": null,
       "forwardError": null
     },
@@ -299,9 +299,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.7003,
+      "trailingYieldPct": 3.6492,
       "annualizedDividend": null,
-      "historyPrice": 80.805,
+      "historyPrice": 81.935,
       "historyError": null,
       "forwardError": null
     },
@@ -372,9 +372,9 @@
         }
       ],
       "trailing12m": 7.428,
-      "trailingYieldPct": 1.1278,
+      "trailingYieldPct": 1.1088,
       "annualizedDividend": null,
-      "historyPrice": 658.656,
+      "historyPrice": 669.91,
       "historyError": null,
       "forwardError": null
     }
