@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:49:49.457900+00:00",
-  "calendarDatesChecked": 38,
+  "generatedAt": "2026-12-19T17:15:13.627082+00:00",
+  "calendarDatesChecked": 23,
   "records": [
     {
       "symbol": "ITW",
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.3672,
+      "trailingYieldPct": 2.3934,
       "annualizedDividend": null,
-      "historyPrice": 276.7,
+      "historyPrice": 273.67,
       "historyError": null,
       "forwardError": null
     },
@@ -105,34 +105,10 @@
       "qualityNote": "Energy income holding. The dividend can be attractive, but oil prices, debt and capital discipline matter.",
       "source": "StockAnalysis forward events + Nasdaq calendar fallback + Yahoo Finance history",
       "dataAvailable": true,
-      "status": "Payment scheduled",
-      "next": {
-        "symbol": "BP",
-        "name": "BP",
-        "amount": 0.5146,
-        "currency": "USD",
-        "declarationDate": null,
-        "exDate": "2026-11-13",
-        "recordDate": "2026-11-13",
-        "payDate": "2026-12-18",
-        "annualizedDividend": null,
-        "source": "StockAnalysis dividend history"
-      },
+      "status": "Awaiting next declaration",
+      "next": null,
       "upcoming": [],
-      "pendingPayments": [
-        {
-          "symbol": "BP",
-          "name": "BP",
-          "amount": 0.5146,
-          "currency": "USD",
-          "declarationDate": null,
-          "exDate": "2026-11-13",
-          "recordDate": "2026-11-13",
-          "payDate": "2026-12-18",
-          "annualizedDividend": null,
-          "source": "StockAnalysis dividend history"
-        }
-      ],
+      "pendingPayments": [],
       "recent": [
         {
           "amount": 0.52,
@@ -190,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.8674,
+      "trailingYieldPct": 4.8686,
       "annualizedDividend": null,
-      "historyPrice": 41.87,
+      "historyPrice": 41.86,
       "historyError": null,
       "forwardError": null
     },
@@ -299,9 +275,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.6492,
+      "trailingYieldPct": 3.6651,
       "annualizedDividend": null,
-      "historyPrice": 81.935,
+      "historyPrice": 81.58,
       "historyError": null,
       "forwardError": null
     },
@@ -311,9 +287,33 @@
       "qualityNote": "Broad-market ETF distributions. Income is diversified across the S&P 500 and can vary quarter to quarter.",
       "source": "StockAnalysis forward events + Nasdaq calendar fallback + Yahoo Finance history",
       "dataAvailable": true,
-      "status": "Awaiting next declaration",
-      "next": null,
-      "upcoming": [],
+      "status": "Confirmed",
+      "next": {
+        "symbol": "VOO",
+        "name": "VOO",
+        "amount": 2.0439,
+        "currency": "USD",
+        "declarationDate": null,
+        "exDate": "2026-12-21",
+        "recordDate": "2026-12-21",
+        "payDate": "2026-12-23",
+        "annualizedDividend": null,
+        "source": "StockAnalysis dividend history"
+      },
+      "upcoming": [
+        {
+          "symbol": "VOO",
+          "name": "VOO",
+          "amount": 2.0439,
+          "currency": "USD",
+          "declarationDate": null,
+          "exDate": "2026-12-21",
+          "recordDate": "2026-12-21",
+          "payDate": "2026-12-23",
+          "annualizedDividend": null,
+          "source": "StockAnalysis dividend history"
+        }
+      ],
       "pendingPayments": [],
       "recent": [
         {
@@ -372,9 +372,9 @@
         }
       ],
       "trailing12m": 7.428,
-      "trailingYieldPct": 1.1088,
+      "trailingYieldPct": 1.1075,
       "annualizedDividend": null,
-      "historyPrice": 669.91,
+      "historyPrice": 670.7,
       "historyError": null,
       "forwardError": null
     }
