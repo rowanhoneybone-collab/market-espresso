@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:14:36.110585+00:00",
-  "calendarDatesChecked": 23,
+  "generatedAt": "2026-12-22T19:34:39.662816+00:00",
+  "calendarDatesChecked": 41,
   "records": [
     {
       "symbol": "ITW",
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.383,
+      "trailingYieldPct": 2.3795,
       "annualizedDividend": null,
-      "historyPrice": 274.86,
+      "historyPrice": 275.27,
       "historyError": null,
       "forwardError": null
     },
@@ -166,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.7773,
+      "trailingYieldPct": 4.7032,
       "annualizedDividend": null,
-      "historyPrice": 42.66,
+      "historyPrice": 43.332,
       "historyError": null,
       "forwardError": null
     },
@@ -275,9 +275,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.5903,
+      "trailingYieldPct": 3.5389,
       "annualizedDividend": null,
-      "historyPrice": 83.28,
+      "historyPrice": 84.489,
       "historyError": null,
       "forwardError": null
     },
@@ -287,7 +287,7 @@
       "qualityNote": "Broad-market ETF distributions. Income is diversified across the S&P 500 and can vary quarter to quarter.",
       "source": "StockAnalysis forward events + Nasdaq calendar fallback + Yahoo Finance history",
       "dataAvailable": true,
-      "status": "Confirmed",
+      "status": "Payment scheduled",
       "next": {
         "symbol": "VOO",
         "name": "VOO",
@@ -300,7 +300,8 @@
         "annualizedDividend": null,
         "source": "StockAnalysis dividend history"
       },
-      "upcoming": [
+      "upcoming": [],
+      "pendingPayments": [
         {
           "symbol": "VOO",
           "name": "VOO",
@@ -314,8 +315,16 @@
           "source": "StockAnalysis dividend history"
         }
       ],
-      "pendingPayments": [],
       "recent": [
+        {
+          "amount": 2.044,
+          "currency": "USD",
+          "exDate": "2026-12-21",
+          "payDate": null,
+          "recordDate": null,
+          "declarationDate": null,
+          "source": "Yahoo Finance historical distributions"
+        },
         {
           "amount": 1.823,
           "currency": "USD",
@@ -360,21 +369,12 @@
           "recordDate": null,
           "declarationDate": null,
           "source": "Yahoo Finance historical distributions"
-        },
-        {
-          "amount": 1.745,
-          "currency": "USD",
-          "exDate": "2025-06-30",
-          "payDate": null,
-          "recordDate": null,
-          "declarationDate": null,
-          "source": "Yahoo Finance historical distributions"
         }
       ],
-      "trailing12m": 7.428,
-      "trailingYieldPct": 1.1045,
+      "trailing12m": 9.472,
+      "trailingYieldPct": 1.4162,
       "annualizedDividend": null,
-      "historyPrice": 672.54,
+      "historyPrice": 668.81,
       "historyError": null,
       "forwardError": null
     }
