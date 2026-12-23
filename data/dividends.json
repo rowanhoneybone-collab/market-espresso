@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:34:39.662816+00:00",
+  "generatedAt": "2026-12-23T19:15:43.260582+00:00",
   "calendarDatesChecked": 41,
   "records": [
     {
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.3795,
+      "trailingYieldPct": 2.3503,
       "annualizedDividend": null,
-      "historyPrice": 275.27,
+      "historyPrice": 278.685,
       "historyError": null,
       "forwardError": null
     },
@@ -166,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.7032,
+      "trailingYieldPct": 4.7252,
       "annualizedDividend": null,
-      "historyPrice": 43.332,
+      "historyPrice": 43.13,
       "historyError": null,
       "forwardError": null
     },
@@ -275,9 +275,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.5389,
+      "trailingYieldPct": 3.5332,
       "annualizedDividend": null,
-      "historyPrice": 84.489,
+      "historyPrice": 84.625,
       "historyError": null,
       "forwardError": null
     },
@@ -371,10 +371,10 @@
           "source": "Yahoo Finance historical distributions"
         }
       ],
-      "trailing12m": 9.472,
-      "trailingYieldPct": 1.4162,
+      "trailing12m": 7.701,
+      "trailingYieldPct": 1.1431,
       "annualizedDividend": null,
-      "historyPrice": 668.81,
+      "historyPrice": 673.68,
       "historyError": null,
       "forwardError": null
     }
