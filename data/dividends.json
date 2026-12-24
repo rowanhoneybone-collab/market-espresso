@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:15:43.260582+00:00",
+  "generatedAt": "2026-12-24T19:07:40.951298+00:00",
   "calendarDatesChecked": 41,
   "records": [
     {
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.3503,
+      "trailingYieldPct": 2.33,
       "annualizedDividend": null,
-      "historyPrice": 278.685,
+      "historyPrice": 281.11,
       "historyError": null,
       "forwardError": null
     },
@@ -166,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.7252,
+      "trailingYieldPct": 4.6904,
       "annualizedDividend": null,
-      "historyPrice": 43.13,
+      "historyPrice": 43.45,
       "historyError": null,
       "forwardError": null
     },
@@ -275,9 +275,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.5332,
+      "trailingYieldPct": 3.521,
       "annualizedDividend": null,
-      "historyPrice": 84.625,
+      "historyPrice": 84.92,
       "historyError": null,
       "forwardError": null
     },
@@ -287,34 +287,10 @@
       "qualityNote": "Broad-market ETF distributions. Income is diversified across the S&P 500 and can vary quarter to quarter.",
       "source": "StockAnalysis forward events + Nasdaq calendar fallback + Yahoo Finance history",
       "dataAvailable": true,
-      "status": "Payment scheduled",
-      "next": {
-        "symbol": "VOO",
-        "name": "VOO",
-        "amount": 2.0439,
-        "currency": "USD",
-        "declarationDate": null,
-        "exDate": "2026-12-21",
-        "recordDate": "2026-12-21",
-        "payDate": "2026-12-23",
-        "annualizedDividend": null,
-        "source": "StockAnalysis dividend history"
-      },
+      "status": "Awaiting next declaration",
+      "next": null,
       "upcoming": [],
-      "pendingPayments": [
-        {
-          "symbol": "VOO",
-          "name": "VOO",
-          "amount": 2.0439,
-          "currency": "USD",
-          "declarationDate": null,
-          "exDate": "2026-12-21",
-          "recordDate": "2026-12-21",
-          "payDate": "2026-12-23",
-          "annualizedDividend": null,
-          "source": "StockAnalysis dividend history"
-        }
-      ],
+      "pendingPayments": [],
       "recent": [
         {
           "amount": 2.044,
@@ -372,9 +348,9 @@
         }
       ],
       "trailing12m": 7.701,
-      "trailingYieldPct": 1.1431,
+      "trailingYieldPct": 1.1314,
       "annualizedDividend": null,
-      "historyPrice": 673.68,
+      "historyPrice": 680.68,
       "historyError": null,
       "forwardError": null
     }
