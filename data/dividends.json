@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:12:58.527864+00:00",
+  "generatedAt": "2026-12-28T22:53:39.782886+00:00",
   "calendarDatesChecked": 41,
   "records": [
     {
@@ -93,9 +93,9 @@
         }
       ],
       "trailing12m": 6.55,
-      "trailingYieldPct": 2.33,
+      "trailingYieldPct": 2.3183,
       "annualizedDividend": null,
-      "historyPrice": 281.11,
+      "historyPrice": 282.54,
       "historyError": null,
       "forwardError": null
     },
@@ -166,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.6904,
+      "trailingYieldPct": 4.6625,
       "annualizedDividend": null,
-      "historyPrice": 43.45,
+      "historyPrice": 43.71,
       "historyError": null,
       "forwardError": null
     },
@@ -275,9 +275,9 @@
         }
       ],
       "trailing12m": 2.99,
-      "trailingYieldPct": 3.521,
+      "trailingYieldPct": 3.5082,
       "annualizedDividend": null,
-      "historyPrice": 84.92,
+      "historyPrice": 85.23,
       "historyError": null,
       "forwardError": null
     },
@@ -348,9 +348,9 @@
         }
       ],
       "trailing12m": 7.701,
-      "trailingYieldPct": 1.1314,
+      "trailingYieldPct": 1.1338,
       "annualizedDividend": null,
-      "historyPrice": 680.68,
+      "historyPrice": 679.22,
       "historyError": null,
       "forwardError": null
     }
