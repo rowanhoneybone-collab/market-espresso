@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:06:13.497219+00:00",
-  "calendarDatesChecked": 41,
+  "generatedAt": "2027-01-01T20:18:06.445229+00:00",
+  "calendarDatesChecked": 52,
   "records": [
     {
       "symbol": "ITW",
@@ -8,7 +8,7 @@
       "qualityNote": "Dividend-growth industrial. Focus on free cash flow, payout sustainability and continued dividend growth.",
       "source": "StockAnalysis forward events + Nasdaq calendar fallback + Yahoo Finance history",
       "dataAvailable": true,
-      "status": "Confirmed",
+      "status": "Payment scheduled",
       "next": {
         "symbol": "ITW",
         "name": "Illinois Tool Works",
@@ -21,7 +21,8 @@
         "annualizedDividend": null,
         "source": "StockAnalysis dividend history"
       },
-      "upcoming": [
+      "upcoming": [],
+      "pendingPayments": [
         {
           "symbol": "ITW",
           "name": "Illinois Tool Works",
@@ -35,8 +36,16 @@
           "source": "StockAnalysis dividend history"
         }
       ],
-      "pendingPayments": [],
       "recent": [
+        {
+          "amount": 1.72,
+          "currency": "USD",
+          "exDate": "2026-12-31",
+          "payDate": null,
+          "recordDate": null,
+          "declarationDate": null,
+          "source": "Yahoo Finance historical distributions"
+        },
         {
           "amount": 1.72,
           "currency": "USD",
@@ -81,21 +90,12 @@
           "recordDate": null,
           "declarationDate": null,
           "source": "Yahoo Finance historical distributions"
-        },
-        {
-          "amount": 1.5,
-          "currency": "USD",
-          "exDate": "2025-06-30",
-          "payDate": null,
-          "recordDate": null,
-          "declarationDate": null,
-          "source": "Yahoo Finance historical distributions"
         }
       ],
-      "trailing12m": 6.55,
-      "trailingYieldPct": 2.4121,
+      "trailing12m": 6.66,
+      "trailingYieldPct": 2.4416,
       "annualizedDividend": null,
-      "historyPrice": 271.545,
+      "historyPrice": 272.77,
       "historyError": null,
       "forwardError": null
     },
@@ -166,9 +166,9 @@
         }
       ],
       "trailing12m": 2.038,
-      "trailingYieldPct": 4.5953,
+      "trailingYieldPct": 4.587,
       "annualizedDividend": null,
-      "historyPrice": 44.35,
+      "historyPrice": 44.43,
       "historyError": null,
       "forwardError": null
     },
@@ -220,6 +220,15 @@
       "pendingPayments": [],
       "recent": [
         {
+          "amount": 0.954,
+          "currency": "USD",
+          "exDate": "2026-12-31",
+          "payDate": null,
+          "recordDate": null,
+          "declarationDate": null,
+          "source": "Yahoo Finance historical distributions"
+        },
+        {
           "amount": 1.021,
           "currency": "USD",
           "exDate": "2026-09-30",
@@ -263,19 +272,10 @@
           "recordDate": null,
           "declarationDate": null,
           "source": "Yahoo Finance historical distributions"
-        },
-        {
-          "amount": 0.831,
-          "currency": "USD",
-          "exDate": "2025-03-25",
-          "payDate": null,
-          "recordDate": null,
-          "declarationDate": null,
-          "source": "Yahoo Finance historical distributions"
         }
       ],
-      "trailing12m": 2.99,
-      "trailingYieldPct": 3.5189,
+      "trailing12m": 2.949,
+      "trailingYieldPct": 3.4706,
       "annualizedDividend": null,
       "historyPrice": 84.97,
       "historyError": null,
@@ -348,9 +348,9 @@
         }
       ],
       "trailing12m": 7.701,
-      "trailingYieldPct": 1.1596,
+      "trailingYieldPct": 1.158,
       "annualizedDividend": null,
-      "historyPrice": 664.08,
+      "historyPrice": 665.01,
       "historyError": null,
       "forwardError": null
     }
